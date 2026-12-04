@@ -1,7 +1,205 @@
 ---
-title: "Muhammed Farah Hashi"
+# title: "Muhammed Farah Hashi"
+pagetitle: "Muhammed Farah Hashi | Academic Website"
+title-block-style: none
+page-layout: full
+---
+::: {.academic-hero}
+
+::: {.profile-column}
+
+![](images/profile.jpeg){.profile-photo fig-alt="Portrait of Muhammed Farah Hashi"}
+
+
+::: {.profile-links}
+
+[<i class="bi bi-github"></i> GitHub <i class="bi bi-box-arrow-up-right link-arrow"></i>](https://github.com/Hashi-Muhammed){.profile-link target="_blank" rel="noopener noreferrer"}
+
+
+[<span class="orcid-icon">iD</span> ORCID <i class="bi bi-box-arrow-up-right link-arrow"></i>](https://orcid.org/0009-0009-9999-9857){.profile-link target="_blank" rel="noopener noreferrer"}
+
+
+[<i class="bi bi-envelope"></i> Contact <i class="bi bi-chevron-right link-arrow"></i>](contact.qmd){.profile-link}
+
+:::
+
+
+:::
+
+::: {.intro-column}
+
+
+
+# Muhammed Farah Hashi {.academic-name}
+
+::: {.academic-position}
+Applied Microeconomics & Energy Economics
+:::
+
+::: {.academic-affiliation}
+Carl von Ossietzky University of Oldenburg, Germany
+:::
+
 ---
 
-Applied Microeconomics & Energy Economics
 
-Carl von Ossietzky University of Oldenburg, Germany
+::: {.academic-bio}
+
+I am a master's researcher with interests in applied microeconomics, innovation economics, technological change, and the energy transition.
+
+My research combines economic theory, econometric methods, and computational tools to investigate economic and technological transformations.
+
+I am particularly interested in rigorous, transparent, and reproducible empirical research.
+
+:::
+
+
+::: {.academic-actions}
+
+[Explore my research](research.qmd){.academic-button .primary-button}
+
+[Curriculum Vitae](cv.qmd){.academic-button .secondary-button}
+
+:::
+
+:::
+
+:::
+
+
+::: {.homepage-section}
+
+## Research Interests {.section-heading}
+
+::: {.research-grid}
+
+::: {.research-card}
+
+<i class="bi bi-graph-up"></i>
+
+### Applied Microeconomics
+
+Empirical analysis of economic behaviour, markets, and structural transformations.
+
+:::
+
+::: {.research-card}
+
+<i class="bi bi-lightbulb"></i>
+
+### Innovation & Technological Change
+
+Technological progress, innovation dynamics, and the diffusion of emerging technologies.
+
+:::
+
+::: {.research-card}
+
+<i class="bi bi-lightning-charge"></i>
+
+### Energy & Environmental Economics
+
+Energy efficiency, electrification, transportation economics, and the energy transition.
+
+:::
+
+::: {.research-card}
+
+<i class="bi bi-bar-chart-line"></i>
+
+### Applied Econometrics
+
+Panel data econometrics, empirical modelling, and reproducible quantitative research.
+
+:::
+
+:::
+
+:::
+
+
+::: {.homepage-section}
+
+## Research Methods & Computational Tools {.section-heading}
+
+::: {.methods-grid}
+
+::: {.methods-card}
+
+<i class="bi bi-graph-up"></i>
+
+### Research Methods
+
+::: {.methods-list}
+
+- Applied Econometrics
+- Panel Data Analysis
+- Causal inference & Machine Learning
+- Empirical Economic Modelling
+- Statistical Analysis
+- Data Harmonisation & Visualisation
+
+:::
+
+:::
+
+::: {.methods-card}
+
+<i class="bi bi-code-slash"></i>
+
+### Computational Tools
+
+::: {.tool-category}
+
+Statistical Programming
+
+:::
+
+::: {.tool-tags}
+
+[R]{.tool-tag}
+[tidyverse]{.tool-tag}
+[fixest]{.tool-tag}
+[ggplot2]{.tool-tag}
+
+:::
+
+::: {.tool-category}
+
+Reproducible Research
+
+:::
+
+::: {.tool-tags}
+
+[Quarto]{.tool-tag}
+[R Markdown]{.tool-tag}
+[Git]{.tool-tag}
+[GitHub]{.tool-tag}
+
+:::
+
+::: {.tool-category}
+
+Development Environment
+
+:::
+
+::: {.tool-tags}
+
+[Positron]{.tool-tag}
+[RStudio]{.tool-tag}
+
+:::
+
+:::
+
+:::
+
+::: {.research-philosophy}
+
+My research workflow emphasises transparency, reproducibility, and rigorous empirical analysis, from data preparation to estimation and the communication of results.
+
+:::
+
+:::

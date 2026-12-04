@@ -37,7 +37,7 @@ website:
     background: "#142e46"
     foreground: "#ffffff"
     left: "© 2026 Muhammed Farah Hashi"
-    right: "Built with Quarto"
+   
 
 format:
   html:
