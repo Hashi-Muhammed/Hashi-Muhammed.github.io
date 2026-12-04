@@ -1,10 +1,123 @@
 ---
-title: "Research"
+# title: "Research"
 format: html
 ---
 
-## Research Interests
 
-## Current Research
+---
+pagetitle: "Research | Muhammed Farah Hashi"
+title-block-style: none
+page-layout: full
+---
 
-## Working Papers
+::: {.academic-page}
+
+::: {.page-introduction}
+
+# Research {.page-heading}
+
+::: {.page-subtitle}
+
+Research interests, academic orientation and scholarly contributions.
+
+:::
+
+:::
+
+## Research Overview {.section-heading}
+
+::: {.research-overview}
+
+My research interests lie at the intersection of applied microeconomics, innovation economics, and energy economics. I am particularly interested in the economic implications of technological change, structural transformations, and the energy transition.
+
+My methodological interests centre on applied econometrics, quantitative economic analysis, and reproducible empirical research.
+
+:::
+
+## Research Areas {.section-heading}
+
+::: {.research-area-list}
+
+::: {.research-area}
+
+::: {.research-area-icon}
+
+<i class="bi bi-graph-up"></i>
+
+:::
+
+::: {.research-area-content}
+
+### Applied Microeconomics
+
+Empirical analysis of economic behaviour, market dynamics, and structural transformations.
+
+:::
+
+:::
+
+::: {.research-area}
+
+::: {.research-area-icon}
+
+<i class="bi bi-lightbulb"></i>
+
+:::
+
+::: {.research-area-content}
+
+### Innovation Economics
+
+The economics of technological change, innovation, and the diffusion of emerging technologies.
+
+:::
+
+:::
+
+::: {.research-area}
+
+::: {.research-area-icon}
+
+<i class="bi bi-lightning-charge"></i>
+
+:::
+
+::: {.research-area-content}
+
+### Energy & Environmental Economics
+
+Economic dimensions of energy efficiency, transportation, environmental sustainability, and the energy transition.
+
+:::
+
+:::
+
+::: {.research-area}
+
+::: {.research-area-icon}
+
+<i class="bi bi-bar-chart-line"></i>
+
+:::
+
+::: {.research-area-content}
+
+### Applied Econometrics
+
+Econometric methods, statistical modelling, and quantitative approaches to empirical economic research.
+
+:::
+
+:::
+
+:::
+
+## Research Approach {.section-heading}
+
+::: {.research-approach}
+
+My approach to empirical research combines economic theory, econometric methods, and computational tools, with an emphasis on methodological rigour, transparent analytical decisions, and reproducible research workflows.
+
+:::
+
+:::

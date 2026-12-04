@@ -649,3 +649,200 @@ a:focus-visible {
     padding: 10px 16px;
   }
 }
+
+/* ==================================================
+   17. GENERAL ACADEMIC PAGE LAYOUT
+   ================================================== */
+
+.academic-page {
+  max-width: 1100px;
+  margin: 35px auto 55px;
+  padding: 20px 35px;
+}
+
+.page-introduction {
+  border-bottom: 1px solid var(--academic-border);
+  padding-bottom: 25px;
+  margin-bottom: 35px;
+}
+
+.page-heading {
+  font-size: 38px;
+  font-weight: 650;
+  color: var(--academic-primary);
+  line-height: 1.3;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.page-subtitle {
+  color: var(--academic-muted);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.page-subtitle p {
+  margin-bottom: 0;
+}
+
+.academic-page .section-heading {
+  margin-top: 35px;
+}
+
+
+/* ==================================================
+   18. RESEARCH OVERVIEW
+   ================================================== */
+
+.research-overview {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: var(--academic-text);
+  margin-bottom: 35px;
+}
+
+.research-overview p {
+  margin-bottom: 16px;
+}
+
+
+/* ==================================================
+   19. RESEARCH AREAS
+   ================================================== */
+
+.research-area-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.research-area {
+  display: grid;
+  grid-template-columns: 55px minmax(0, 1fr);
+  align-items: start;
+  gap: 22px;
+
+  background-color: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  padding: 25px;
+
+  transition: border-color 0.2s ease;
+}
+
+.research-area:hover {
+  border-color: var(--academic-secondary);
+}
+
+.research-area-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 55px;
+  height: 55px;
+
+  background-color: #edf2f7;
+  color: var(--academic-secondary);
+  border-radius: 6px;
+  font-size: 25px;
+}
+
+.research-area-icon p {
+  margin: 0;
+}
+
+.research-area-content h3 {
+  color: var(--academic-primary);
+  font-size: 19px;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.research-area-content p {
+  color: var(--academic-muted);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+
+/* ==================================================
+   20. RESEARCH APPROACH
+   ================================================== */
+
+.research-approach {
+  background-color: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  padding: 30px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.research-principle {
+  border-left: 3px solid var(--academic-secondary);
+  padding-left: 20px;
+  margin-top: 25px;
+}
+
+.research-principle h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--academic-primary);
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.research-principle p {
+  color: var(--academic-muted);
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+
+/* ==================================================
+   21. RESPONSIVE ACADEMIC PAGES
+   ================================================== */
+
+@media (max-width: 768px) {
+
+  .academic-page {
+    margin: 20px auto 35px;
+    padding: 15px 20px;
+  }
+
+  .page-heading {
+    font-size: 30px;
+  }
+
+  .page-subtitle {
+    font-size: 15px;
+  }
+
+  .research-area {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .research-area-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+  }
+
+  .research-area-content h3 {
+    font-size: 17px;
+  }
+
+  .research-approach {
+    padding: 22px;
+  }
+}
