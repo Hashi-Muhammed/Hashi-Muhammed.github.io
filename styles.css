@@ -1,0 +1,1032 @@
+
+/* ==================================================
+   ACADEMIC WEBSITE
+   Global visual identity
+   ================================================== */
+
+:root {
+  --academic-primary: #142e46;
+  --academic-secondary: #365775;
+  --academic-background: #f5f7fa;
+  --academic-surface: #ffffff;
+  --academic-text: #243447;
+  --academic-muted: #64748b;
+  --academic-border: #dce4ec;
+}
+
+
+/* ==================================================
+   1. GLOBAL TYPOGRAPHY AND BACKGROUND
+   ================================================== */
+
+body {
+  background-color: var(--academic-background);
+  color: var(--academic-text);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+h1, h2, h3, h4 {
+  color: var(--academic-primary);
+  font-weight: 600;
+}
+
+a {
+  color: var(--academic-secondary);
+}
+
+
+/* ==================================================
+   2. NAVIGATION BAR
+   ================================================== */
+
+.navbar {
+  background-color: var(--academic-primary);
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.navbar .nav-link {
+  font-size: 15px;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+
+/* ==================================================
+   3. ACADEMIC HOMEPAGE LAYOUT
+   ================================================== */
+
+
+.academic-hero {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 50px;
+  align-items: start;
+
+  max-width: 1100px;
+  margin: 35px auto 45px;
+  padding: 20px 35px;
+}
+
+
+/* ==================================================
+   4. PROFILE PHOTOGRAPH
+   ================================================== */
+
+.profile-column {
+  text-align: center;
+}
+
+.profile-photo {
+  width: 100%;
+  max-width: 260px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+
+  border-radius: 6px;
+  border: 1px solid var(--academic-border);
+  box-shadow: 0 4px 16px rgba(20, 46, 70, 0.08);
+}
+
+
+/* Professional and academic profile links */
+
+.profile-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.profile-links p {
+  margin: 0;
+}
+
+.profile-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  padding: 10px 14px;
+
+  background-color: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: 5px;
+
+  color: var(--academic-primary);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+
+  transition: background-color 0.2s ease,
+              border-color 0.2s ease;
+}
+
+.profile-link:hover {
+  background-color: #edf2f7;
+  border-color: var(--academic-secondary);
+  color: var(--academic-primary);
+  text-decoration: none;
+}
+
+.profile-link .bi {
+  font-size: 18px;
+}
+
+.profile-link .link-arrow {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--academic-muted);
+}
+
+.profile-link:focus-visible {
+  outline: 2px solid var(--academic-secondary);
+  outline-offset: 3px;
+}
+
+
+/* ORCID identifier icon */
+
+.orcid-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 18px;
+  height: 18px;
+
+  background-color: #a6ce39;
+  color: #ffffff;
+  border-radius: 50%;
+
+  font-size: 11px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+
+/* ==================================================
+   5. ACADEMIC INTRODUCTION
+   ================================================== */
+
+.intro-column {
+  padding-top: 5px;
+  min-width: 0;
+}
+
+.academic-label {
+  color: var(--academic-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  margin-bottom: 12px;
+}
+
+.academic-name {
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 650;
+  line-height: 1.2;
+  color: var(--academic-primary);
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.academic-position {
+  font-size: 21px;
+  font-weight: 500;
+  color: var(--academic-secondary);
+  margin-bottom: 8px;
+}
+
+.academic-affiliation {
+  font-size: 16px;
+  color: var(--academic-muted);
+  margin-bottom: 22px;
+}
+
+.intro-column p {
+  margin-bottom: 18px;
+}
+
+.intro-column hr {
+  border-color: var(--academic-border);
+  opacity: 1;
+  margin: 22px 0;
+}
+
+/* Academic biography */
+
+.academic-bio {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: var(--academic-text);
+  border-top: 1px solid var(--academic-border);
+  padding-top: 22px;
+  margin-top: 22px;
+}
+
+.academic-bio p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+
+/* ==================================================
+   6. ACADEMIC NAVIGATION BUTTONS
+   ================================================== */
+
+.academic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.academic-actions p {
+  margin: 0;
+}
+
+.academic-button {
+  display: inline-block;
+  padding: 11px 22px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.primary-button {
+  background-color: var(--academic-primary);
+  color: white;
+  border: 1px solid var(--academic-primary);
+}
+
+.primary-button:hover {
+  background-color: var(--academic-secondary);
+  color: white;
+}
+
+.secondary-button {
+  background-color: transparent;
+  color: var(--academic-primary);
+  border: 1px solid var(--academic-primary);
+}
+
+.secondary-button:hover {
+  background-color: var(--academic-primary);
+  color: white;
+}
+
+
+/* ==================================================
+   7. RESPONSIVE DESIGN
+   ================================================== */
+
+@media (max-width: 768px) {
+
+  .academic-hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .profile-photo {
+    max-width: 220px;
+  }
+
+  .intro-column {
+    padding-top: 0;
+  }
+
+  .academic-name {
+    font-size: 32px;
+  }
+
+  .academic-position {
+    font-size: 18px;
+  }
+
+  .academic-affiliation {
+    font-size: 15px;
+  }
+}
+
+
+/* ==================================================
+   8. HOMEPAGE CONTENT SECTIONS
+   ================================================== */
+
+
+.homepage-section {
+  max-width: 1100px;
+  margin: 0 auto 45px;
+  padding: 0 35px;
+}
+
+
+
+.section-heading {
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--academic-primary);
+  border-bottom: none;
+  margin-top: 0;
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 3px;
+  background-color: var(--academic-secondary);
+  margin-top: 10px;
+}
+
+
+/* ==================================================
+   9. RESEARCH INTERESTS GRID
+   ================================================== */
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.research-card {
+  background-color: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  padding: 28px;
+
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.research-card:hover {
+  border-color: var(--academic-secondary);
+  box-shadow: 0 4px 15px rgba(20, 46, 70, 0.06);
+}
+
+.research-card .bi {
+  font-size: 28px;
+  color: var(--academic-secondary);
+}
+
+.research-card h3 {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--academic-primary);
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.research-card p {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--academic-muted);
+  margin-bottom: 0;
+}
+
+
+/* ==================================================
+   10. RESPONSIVE RESEARCH SECTIONS
+   ================================================== */
+
+@media (max-width: 768px) {
+
+  .homepage-section {
+    padding: 0 20px;
+    margin-bottom: 35px;
+  }
+
+  .research-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .research-card {
+    padding: 22px;
+  }
+
+  .section-heading {
+    font-size: 25px;
+  }
+}
+
+/* ==================================================
+   11. RESEARCH METHODS AND COMPUTATIONAL TOOLS
+   ================================================== */
+
+.methods-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.methods-card {
+  background-color: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  padding: 28px;
+}
+
+.methods-card .bi {
+  font-size: 28px;
+  color: var(--academic-secondary);
+}
+
+.methods-card h3 {
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--academic-primary);
+  margin-top: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--academic-border);
+}
+
+
+/* Research methods list */
+
+.methods-list ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.methods-list li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 14px;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--academic-text);
+}
+
+.methods-list li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  color: var(--academic-secondary);
+  font-weight: 600;
+}
+
+
+/* ==================================================
+   12. COMPUTATIONAL TOOL CATEGORIES
+   ================================================== */
+
+.tool-category {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--academic-muted);
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.tool-category p {
+  margin-bottom: 0;
+}
+
+.tool-tags p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 0;
+}
+
+.tool-tag {
+  display: inline-block;
+  background-color: #edf2f7;
+  color: var(--academic-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+
+/* ==================================================
+   13. RESEARCH PHILOSOPHY
+   ================================================== */
+
+.research-philosophy {
+  margin-top: 25px;
+  padding: 15px 22px;
+  border-left: 3px solid var(--academic-secondary);
+  color: var(--academic-muted);
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.research-philosophy p {
+  margin-bottom: 0;
+}
+
+
+/* ==================================================
+   14. RESPONSIVE METHODS SECTION
+   ================================================== */
+
+@media (max-width: 768px) {
+
+  .methods-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .methods-card {
+    padding: 22px;
+  }
+
+  .methods-card h3 {
+    font-size: 19px;
+  }
+
+  .research-philosophy {
+    font-size: 14px;
+  }
+}
+
+/* ==================================================
+   15. FINAL HOMEPAGE REFINEMENT
+   ================================================== */
+
+.research-card,
+.methods-card {
+  background-color: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(20, 46, 70, 0.025);
+}
+
+.research-card:hover,
+.methods-card:hover {
+  border-color: #b8c8d8;
+  box-shadow: 0 4px 12px rgba(20, 46, 70, 0.05);
+}
+
+.research-card,
+.methods-card {
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+/* Accessible keyboard navigation */
+
+a:focus-visible {
+  outline: 2px solid var(--academic-secondary);
+  outline-offset: 3px;
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ==================================================
+   16. FINAL MOBILE REFINEMENT
+   ================================================== */
+
+@media (max-width: 768px) {
+
+  .academic-hero {
+    margin: 20px auto 35px;
+    padding: 15px 20px;
+    gap: 30px;
+  }
+
+  .profile-column {
+    max-width: 240px;
+    margin: 0 auto;
+  }
+
+  .academic-name {
+    font-size: 30px;
+  }
+
+  .academic-position {
+    font-size: 18px;
+  }
+
+  .homepage-section {
+    padding: 0 20px;
+    margin-bottom: 35px;
+  }
+
+  .academic-actions {
+    gap: 10px;
+  }
+
+  .academic-button {
+    padding: 10px 16px;
+  }
+}
+
+/* ==================================================
+   17. GENERAL ACADEMIC PAGE LAYOUT
+   ================================================== */
+
+.academic-page {
+  max-width: 1100px;
+  margin: 35px auto 55px;
+  padding: 20px 35px;
+}
+
+.page-introduction {
+  border-bottom: 1px solid var(--academic-border);
+  padding-bottom: 25px;
+  margin-bottom: 35px;
+}
+
+.page-heading {
+  font-size: 38px;
+  font-weight: 650;
+  color: var(--academic-primary);
+  line-height: 1.3;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.page-subtitle {
+  color: var(--academic-muted);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.page-subtitle p {
+  margin-bottom: 0;
+}
+
+.academic-page .section-heading {
+  margin-top: 35px;
+}
+
+
+/* ==================================================
+   18. RESEARCH OVERVIEW
+   ================================================== */
+
+.research-overview {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: var(--academic-text);
+  margin-bottom: 35px;
+}
+
+.research-overview p {
+  margin-bottom: 16px;
+}
+
+
+/* ==================================================
+   19. RESEARCH AREAS
+   ================================================== */
+
+.research-area-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.research-area {
+  display: grid;
+  grid-template-columns: 55px minmax(0, 1fr);
+  align-items: start;
+  gap: 22px;
+
+  background-color: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  padding: 25px;
+
+  transition: border-color 0.2s ease;
+}
+
+.research-area:hover {
+  border-color: var(--academic-secondary);
+}
+
+.research-area-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 55px;
+  height: 55px;
+
+  background-color: #edf2f7;
+  color: var(--academic-secondary);
+  border-radius: 6px;
+  font-size: 25px;
+}
+
+.research-area-icon p {
+  margin: 0;
+}
+
+.research-area-content h3 {
+  color: var(--academic-primary);
+  font-size: 19px;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.research-area-content p {
+  color: var(--academic-muted);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+
+/* ==================================================
+   20. RESEARCH APPROACH
+   ================================================== */
+
+.research-approach {
+  background-color: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  padding: 30px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.research-principle {
+  border-left: 3px solid var(--academic-secondary);
+  padding-left: 20px;
+  margin-top: 25px;
+}
+
+.research-principle h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--academic-primary);
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.research-principle p {
+  color: var(--academic-muted);
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+
+/* ==================================================
+   21. RESPONSIVE ACADEMIC PAGES
+   ================================================== */
+
+@media (max-width: 768px) {
+
+  .academic-page {
+    margin: 20px auto 35px;
+    padding: 15px 20px;
+  }
+
+  .page-heading {
+    font-size: 30px;
+  }
+
+  .page-subtitle {
+    font-size: 15px;
+  }
+
+  .research-area {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .research-area-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+  }
+
+  .research-area-content h3 {
+    font-size: 17px;
+  }
+
+  .research-approach {
+    padding: 22px;
+  }
+}
+
+/* ==================================================
+   22. ACADEMIC CV PAGE
+   ================================================== */
+
+.cv-entry {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 30px;
+
+  padding: 22px 0;
+  border-bottom: 1px solid var(--academic-border);
+}
+
+.cv-entry:last-child {
+  border-bottom: none;
+}
+
+.cv-date {
+  color: var(--academic-muted);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.cv-date p {
+  margin-bottom: 0;
+}
+
+.cv-details h3 {
+  color: var(--academic-primary);
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.cv-details p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 6px;
+}
+
+.cv-institution {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--academic-secondary);
+}
+
+.cv-location {
+  font-size: 14px;
+  color: var(--academic-muted);
+}
+
+
+/* ==================================================
+   23. RESEARCH AND COMPUTATIONAL SKILLS
+   ================================================== */
+
+.cv-skills {
+  background-color: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  padding: 10px 28px;
+}
+
+.cv-skill-row {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--academic-border);
+}
+
+.cv-skill-row:last-child {
+  border-bottom: none;
+}
+
+.cv-skill-row h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--academic-primary);
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.cv-skill-row p {
+  font-size: 15px;
+  color: var(--academic-muted);
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+
+
+/* ==================================================
+   CONTACT PAGE
+   ================================================== */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.contact-card {
+  background-color: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: 6px;
+  padding: 30px;
+
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.contact-card:hover {
+  border-color: var(--academic-secondary);
+  box-shadow: 0 4px 12px rgba(20, 46, 70, 0.06);
+}
+
+.contact-card i {
+  color: var(--academic-secondary);
+  font-size: 30px;
+}
+
+.contact-card h3 {
+  color: var(--academic-primary);
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 12px;
+}
+
+.contact-card p {
+  color: var(--academic-muted);
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+
+.contact-card a {
+  color: var(--academic-secondary);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+.contact-orcid-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+
+  background-color: #a6ce39;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+
+/* ==================================================
+   RESPONSIVE CONTACT PAGE
+   ================================================== */
+
+@media (max-width: 768px) {
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .contact-card {
+    padding: 24px;
+  }
+
+  .contact-card h3 {
+    font-size: 18px;
+  }
+}

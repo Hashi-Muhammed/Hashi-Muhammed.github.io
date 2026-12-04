@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Institutional Affiliation\nCarl von Ossietzky University of Oldenburg\nOldenburg, Germany\nUniversity Website\n\n\n\n\n\nAcademic Email\nSend an Email\n\n\n\n\n\nGitHub\nProfessional GitHub profile.\nHashi-Muhammed\n\n\n\niD\n\nORCID\nAcademic researcher identifier.\nView ORCID Profile"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Muhammed Farah Hashi",
+    "section": "",
+    "text": "GitHub \niD ORCID \n Contact \n\n\n\n\n\nApplied Microeconomics & Energy Economics\n\n\nCarl von Ossietzky University of Oldenburg, Germany\n\n\n\nI am a master’s researcher with interests in applied microeconomics, innovation economics, technological change, and the energy transition.\nMy research combines economic theory, econometric methods, and computational tools to investigate economic and technological transformations.\nI am particularly interested in rigorous, transparent, and reproducible empirical research.\n\n\nExplore my research\nCurriculum Vitae"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Muhammed Farah Hashi",
+    "section": "Research Interests",
+    "text": "Research Interests\n\n\n\n\nApplied Microeconomics\nEmpirical analysis of economic behaviour, markets, and structural transformations.\n\n\n\n\n\nInnovation & Technological Change\nTechnological progress, innovation dynamics, and the diffusion of emerging technologies.\n\n\n\n\n\nEnergy & Environmental Economics\nEnergy efficiency, electrification, transportation economics, and the energy transition.\n\n\n\n\n\nApplied Econometrics\nPanel data econometrics, empirical modelling, and reproducible quantitative research."
+  },
+  {
+    "objectID": "index.html#research-methods-computational-tools",
+    "href": "index.html#research-methods-computational-tools",
+    "title": "Muhammed Farah Hashi",
+    "section": "Research Methods & Computational Tools",
+    "text": "Research Methods & Computational Tools\n\n\n\n\nResearch Methods\n\n\nApplied Econometrics\nPanel Data Analysis\nCausal inference & Machine Learning\nEmpirical Economic Modelling\nStatistical Analysis\nData Harmonisation & Visualisation\n\n\n\n\n\n\n\nComputational Tools\n\nStatistical Programming\n\n\nR tidyverse fixest ggplot2\n\n\nReproducible Research\n\n\nQuarto R Markdown Git GitHub\n\n\nDevelopment Environment\n\n\nPositron RStudio\n\n\n\n\n\nMy research workflow emphasises transparency, reproducibility, and rigorous empirical analysis, from data preparation to estimation and the communication of results."
+  }
+]
