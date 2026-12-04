@@ -2,6 +2,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - files/cv.pdf
 
 website:
   title: "Muhammed Farah Hashi"
@@ -12,23 +14,21 @@ website:
     foreground: "#ffffff"
     search: true
 
-    left:
+    right:
       - href: index.qmd
         text: Home
 
       - href: research.qmd
         text: Research
 
-      - href: cv.qmd
+      - href: files/HashiCv.pdf
         text: CV
-
-      - href: code-data.qmd
-        text: Code & Data
+        target: _blank
 
       - href: contact.qmd
         text: Contact
 
-    right:
+    
       - icon: github
         href: https://github.com/Hashi-Muhammed
         aria-label: GitHub

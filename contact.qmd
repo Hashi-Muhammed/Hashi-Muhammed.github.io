@@ -1,12 +1,74 @@
 ---
-title: "Contact"
-format: html
+pagetitle: "Contact | Muhammed Farah Hashi"
+title-block-style: none
+page-layout: full
 ---
 
-## Academic Affiliation
+::: {.academic-page}
 
-Carl von Ossietzky University of Oldenburg, Germany
+::: {.page-introduction}
 
-## Academic Profiles
+# Contact {.page-heading}
 
-[GitHub](https://github.com/Hashi-Muhammed)
+::: {.page-subtitle}
+
+
+
+:::
+
+:::
+
+::: {.contact-grid}
+
+::: {.contact-card}
+
+<i class="bi bi-building"></i>
+
+### Institutional Affiliation
+
+Carl von Ossietzky University of Oldenburg
+
+Oldenburg, Germany
+
+[University Website](https://uol.de/en){target="_blank" rel="noopener noreferrer"}
+
+:::
+
+::: {.contact-card}
+
+<i class="bi bi-envelope"></i>
+
+### Academic Email
+
+
+[Send an Email](mfhashi90@yahoo.com)
+
+:::
+
+::: {.contact-card}
+
+<i class="bi bi-github"></i>
+
+### GitHub
+
+Professional GitHub profile.
+
+[Hashi-Muhammed](https://github.com/Hashi-Muhammed){target="_blank" rel="noopener noreferrer"}
+
+:::
+
+::: {.contact-card}
+
+<span class="contact-orcid-icon">iD</span>
+
+### ORCID
+
+Academic researcher identifier.
+
+[View ORCID Profile](https://orcid.org/0009-0009-9999-9857){target="_blank" rel="noopener noreferrer"}
+
+:::
+
+:::
+
+:::

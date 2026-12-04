@@ -58,7 +58,7 @@ I am particularly interested in rigorous, transparent, and reproducible empirica
 
 [Explore my research](research.qmd){.academic-button .primary-button}
 
-[Curriculum Vitae](cv.qmd){.academic-button .secondary-button}
+[Curriculum Vitae](files/HashiCv.pdf){.academic-button .secondary-button target="_blank" rel="noopener noreferrer"}
 
 :::
 
