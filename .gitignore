@@ -1,0 +1,22 @@
+# Quarto generated files
+/.quarto/
+/_site/
+/_freeze/
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# IDE configuration
+/.vscode/
+/.positron/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.Renviron
+.env

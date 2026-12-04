@@ -1,0 +1,12 @@
+---
+title: "Contact"
+format: html
+---
+
+## Academic Affiliation
+
+Carl von Ossietzky University of Oldenburg, Germany
+
+## Academic Profiles
+
+[GitHub](https://github.com/Hashi-Muhammed)

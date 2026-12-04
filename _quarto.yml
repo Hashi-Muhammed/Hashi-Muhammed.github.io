@@ -1,0 +1,52 @@
+
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Muhammed Farah Hashi"
+  description: "Academic research in applied microeconomics, innovation and energy economics."
+
+  navbar:
+    background: "#142e46"
+    foreground: "#ffffff"
+    search: true
+
+    left:
+      - href: index.qmd
+        text: Home
+
+      - href: research.qmd
+        text: Research
+
+      - href: cv.qmd
+        text: CV
+
+      - href: code-data.qmd
+        text: Code & Data
+
+      - href: contact.qmd
+        text: Contact
+
+    right:
+      - icon: github
+        href: https://github.com/Hashi-Muhammed
+        aria-label: GitHub
+
+  page-footer:
+    background: "#142e46"
+    foreground: "#ffffff"
+    left: "© 2026 Muhammed Farah Hashi"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    fontsize: 1.05rem
+    linestretch: 1.6
+
+
+

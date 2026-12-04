@@ -1,0 +1,10 @@
+---
+title: "Curriculum Vitae"
+format: html
+---
+
+## Education
+
+## Research Experience
+
+## Research and Computational Skills
